@@ -1,4 +1,4 @@
-match(f=v) - match packets whose field f has value v
+match(f=v): match packets whose field f has value v
 
 builtin fields are
 FIELD                  TYPE            EXAMPLE
