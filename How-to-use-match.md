@@ -1,7 +1,12 @@
 match(f=v): match packets whose field f has value v
+***
 
 builtin fields are
+
+***
 FIELD                  TYPE            EXAMPLE
+***
+
 switch                 int             4
 inport                 int             3
 outport                int             2
