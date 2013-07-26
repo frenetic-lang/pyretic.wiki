@@ -1,23 +1,24 @@
 ### match(f=v): match packets whose field f has value v
 
-builtin fields are
-FIELD                  TYPE            EXAMPLE
-switch                 int             4
-inport                 int             3
-outport                int             2
-srcmac                 MAC             MAC('00:00:00:00:00:01')
-dstmac                 MAC             MAC('00:00:00:00:00:03')
-srcip                  IP,string       IP('10.0.1.1'), '10.0.0/24'
-dstip                  IP,string       IP('10.0.1.2'), '10.0.1/24'
-tos                    int             0
-srcport                int             80
-dstport                int             8080
-ethtype                int             1
-protocol               int             7
-vlan_id                int             0
-vlan_pcp               int             0
-
-e.g.,
-match(srcip=IP("1.1.1.2"))
-match(srcmac=MAC("00:00:00:00:00:01"))
-match(switch=4)
+builtin fields are:
+<table>
+<tr><td>FIELD</td>                  <td>TYPE</td>            <td>E.G.</td></tr>
+<tr><td>switch</td>                 <td>int</td>            <td>4</td>   </tr>
+<tr><td>inport</td>                 <td>int</td>             <td>3</td>   </tr>
+<tr><td>outport</td>                <td>int</td>             <td>2</td>   </tr>
+<tr><td>srcmac    </td><td>             MAC       </td><td>      MAC('00:00:00:00:00:01') </td></tr>  
+<tr><td>dstmac    </td><td>             MAC       </td><td>      MAC('00:00:00:00:00:03') </td></tr>  
+<tr><td>srcip     </td><td>             IP,string   </td><td>    IP('10.0.1.1'), '10.0.0/24'   </td></tr>
+<tr><td>dstip      </td><td>            IP,string     </td><td>  IP('10.0.1.2'), '10.0.1/24'</td></tr>   
+<tr><td>tos          </td><td>          int    </td><td>         0   </td></tr>
+<tr><td>srcport      </td><td>          int     </td><td>        80   </td></tr>
+<tr><td>dstport      </td><td>          int    </td><td>         8080  </td></tr> 
+<tr><td>ethtype       </td><td>         int    </td><td>         1   </td></tr>
+<tr><td>protocol    </td><td>           int     </td><td>        7   </td></tr>
+<tr><td>vlan_id     </td><td>           int      </td><td>       0   </td></tr>
+<tr><td>vlan_pcp      </td><td>         int     </td><td>        0   </td></tr>
+</table>   
+e.g.,   
+match(srcip=IP("1.1.1.2"))   
+match(srcmac=MAC("00:00:00:00:00:01"))   
+match(switch=4)   
