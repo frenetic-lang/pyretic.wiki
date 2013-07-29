@@ -1,5 +1,5 @@
 <table>
-<tr><td>Policy</td><td>Syntax</td><td>Semantics</td><td>E.G.</td></tr>
+<tr><td>POLICY</td><td>SYNTAX</td><td>SEMANTICS</td><td>E.G.</td></tr>
 <tr><td>match</td><td>match(f=v)</td><td>returns set containing packet if packet's field f matches value, empty set otherwise v</td><td>match(dstmac=MAC('00:00:00:00:00:01'))</td></tr>
 <tr><td>drop</td><td>drop</td><td>returns empty set</td><td>drop</td></tr>
 <tr><td>identity</td><td>identity</td><td>returns set containing copy of packet</td><td>identity</td></tr>
