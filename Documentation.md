@@ -4,3 +4,6 @@ If you don't see the information you need below, please email jreich@cs.princeto
 * [Language Basics](https://github.com/frenetic-lang/pyretic/wiki/Language-basics)
 * [The Main Method](https://github.com/frenetic-lang/pyretic/wiki/Main-method)
 * [How to Use Match](https://github.com/frenetic-lang/pyretic/wiki/How-to-use-match)
+* [Installing Pyretic from Source](https://github.com/frenetic-lang/pyretic/blob/master/INSTALL.md) (NOTE: you can save yourself some hassle by just downloading our pre-packaged VM at [the Pyretic project page](http://frenetic-lang.org/pyretic/) - it's just the stock Mininet 2.0.0 VM with Pyretic set up and ready to go)
+* [Running Pyretic from the Command Line](https://github.com/frenetic-lang/pyretic/blob/master/GETTING_STARTED.md)
+ 
