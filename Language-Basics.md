@@ -1,5 +1,5 @@
 <table>
-<tr><td>POLICY</td><td>SYNTAX</td><td>SEMANTICS</td><td>E.G.</td></tr>
+<tr><td>POLICY</td><td>SYNTAX</td><td>SEMANTICS</td><td>EXAMPLE</td></tr>
 <tr><td>match</td><td>match(f=v)</td><td>returns set containing packet if packet's field f matches value, empty set otherwise v</td><td>match(dstmac=MAC('00:00:00:00:00:01'))</td></tr>
 <tr><td>drop</td><td>drop</td><td>returns empty set</td><td>drop</td></tr>
 <tr><td>identity</td><td>identity</td><td>returns set containing copy of packet</td><td>identity</td></tr>
@@ -18,7 +18,7 @@ and
 ```
 condition2 = match(dstmac=MAC(00:00:00:00:00:01)) >> match(srcmac=MAC(00:00:00:00:00:02))
 ```
-is that the outport of the former (condition1) is a FilterPolicy and the output of the later (condition2) is just a Policy.  condition1 and condition2 will do the exact same thing, but since condition2 isn't a subclass of FilterPolicy writing 
+is that the outport of the former (condition1) is a FilterPolicy and the output of the later (condition2) is just a Policy.  condition1 and condition2 will produce identical output, but since condition2 isn't a subclass of FilterPolicy writing 
 ```
 ~condition2
 ```
