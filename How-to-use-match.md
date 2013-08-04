@@ -1,8 +1,8 @@
 ### match(f=v): match packets whose field f has value v
 
-builtin fields are:
+Built-in fields are:
 <table>
-<tr><td>FIELD</td>                  <td>TYPE</td>            <td>E.G.</td></tr>
+<tr><td>FIELD</td>                  <td>TYPE</td>            <td>EXAMPLE</td></tr>
 <tr><td>switch</td>                 <td>int</td>            <td>4</td>   </tr>
 <tr><td>inport</td>                 <td>int</td>             <td>3</td>   </tr>
 <tr><td>outport</td>                <td>int</td>             <td>2</td>   </tr>
@@ -18,7 +18,7 @@ builtin fields are:
 <tr><td>vlan_id     </td><td>           int      </td><td>       0   </td></tr>
 <tr><td>vlan_pcp      </td><td>         int     </td><td>        0   </td></tr>
 </table>   
-e.g.,   
+Examples:   
 match(srcip=IP("1.1.1.2"))   
 match(srcmac=MAC("00:00:00:00:00:01"))   
 match(switch=4)   
