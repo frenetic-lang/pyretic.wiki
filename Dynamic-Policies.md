@@ -20,7 +20,7 @@ The programmer creates a new ``round-robin load balancer'' dynamic policy class 
      self.policy = match(dstport=80) >> Q
 
    def round_robin(self,pkt):
-      …
+     ...
 ```
 Note that here the query Q is defined as in the previous subsection; the only difference is that the the programmer registers round_robin as the callback, instead of printer. The programmer then creates a new instance of rrlb (say one running on switch 3 and sending requests to server replicas at 2.2.2.8 and 2.2.2.9) in the standard way
 ```
