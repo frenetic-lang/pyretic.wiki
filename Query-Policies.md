@@ -1,5 +1,5 @@
 In traditional OpenFlow programs, collecting traffic statistics involves installing rules (so that byte and packet counters are available), issuing queries to poll these counters, parsing the responses when they arrive, and combining counter values across multiple rules.
-In Pyretic, network monitors are just another simple type of policy that may be conjoined to any of the other policies seen so far. Table 2 shows several different kinds of monitoring policies available in Pyretic, including policies that monitor raw packets, packet counts, and byte counts. The forwarding behavior of these policies is the same as a policy that drops all packets.
+In Pyretic, network monitors are just another simple type of policy that may be conjoined to any of the other policies seen so far. The table below shows several different kinds of monitoring policies available in Pyretic, including policies that monitor raw packets, packet counts, and byte counts. The forwarding behavior of these policies is the same as a policy that drops all packets.
 
 <table>
 <tr><td align="left"><b>Syntax</b></td><td align="left"><b>Summary</b></td></tr>
