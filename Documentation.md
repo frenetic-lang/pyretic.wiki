@@ -3,7 +3,8 @@ If you don't see the information you need below, please email jreich@cs.princeto
 
 * [The Main Method](https://github.com/frenetic-lang/pyretic/wiki/Main-method)
 * [Language Basics](https://github.com/frenetic-lang/pyretic/wiki/Language-basics)
-* [How to Use Match](https://github.com/frenetic-lang/pyretic/wiki/How-to-use-match)
+* [More About Match](https://github.com/frenetic-lang/pyretic/wiki/How-to-use-match)
+* [Query Policies](https://github.com/frenetic-lang/pyretic/wiki/Query-Policies)
 * [Dynamic Policies](https://github.com/frenetic-lang/pyretic/wiki/Dynamic-Policies)
 * [6-page Overview of Pyretic](https://skydrive.live.com/redir?resid=382BA9843CF712DF!858&authkey=!AFmE8K2a5XPON0U)
 * [Running Pyretic from the Command Line](https://github.com/frenetic-lang/pyretic/blob/master/GETTING_STARTED.md)
