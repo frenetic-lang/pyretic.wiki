@@ -1,3 +1,8 @@
+### Policies: Pyretic's Foundation
+Conceptually, a Pyretic policy is a function that takes a packet as input and returns a set of packets.  This function describes what the network switches should do with incoming packets.  For example a function that takes any packet and returns the empty set when applied as the overall network policy will cause the network to drop all packets.  Likewise a function that takes any packet arriving at a given location (switch and port) and returns the set of packets which are identical to the original but located respectively at the ports at that switch which lie on the network spanning tree, applied as the overall network policy will cause the network to flood all packets.  However, in Pyretic policies can be built from other policies using combinators such as parallel and sequential composition, so policies such as the ones above can be building blocks of the overall network policy, as opposed to only being used as the overall network policy itself.  The [MAC learner module](https://github.com/frenetic-lang/pyretic/blob/master/pyretic/modules/mac_learner.py) provides an example of just such a policy.
+
+
+### Summary of Basic Policies
 <table>
 <tr><td>POLICY</td><td>SYNTAX</td><td>SEMANTICS</td><td>EXAMPLE</td></tr>
 <tr><td>match</td><td>match(f=v)</td><td>returns set containing packet if packet's field f matches value v, empty set otherwise</td><td>match(dstmac=MAC('00:00:00:00:00:01'))</td></tr>
@@ -10,7 +15,10 @@
 <tr><td>sequential composition</td><td>A >> B</td><td>returns B's output where A's output is B's input</td><td>modify(dstip=IP(10.0.0.2)) >> fwd(2)  match(switch=1) >> flood()</td></tr>
 <tr><td>negation</td><td> ~A </td><td>returns logical negation of filter* policies </td><td> ~match(switch=1) </td></tr>
 </table>
-* Filter policies are policies that don't change the packet - either a set containing just the packet is returned or the empty set is returned.  match, drop, and identity are filters.  The negation (~), conjunction (&), and disjunction (|) are only defined on filter policies - you will get a type error if you attempt to write something like "match(switch=1) & fwd(1)" or "~flood()".  Negation is defined above.  Conjunction (&) and disjunction (|) evaluate in exactly the same way as the sequential (>>) and parallel (+) composition operators, respectively.  The only difference between
+* Note: unlike other basic policy types, drop and identity don't require a constructor call "()".  This is because they are singletons - there is only one drop policy and only one identity policy - unlike say the fwd policy type which can have many different policy instantiations [e.g., fwd(1), fwd(2), …].
+
+### Filter Policies 
+Filter policies (or "filters" for short) are policies that don't change the packet - either a set containing just the packet is returned or the empty set is returned.  match, drop, and identity are filters.  The negation (~), conjunction (&), and disjunction (|) are only defined on filter policies - you will get a type error if you attempt to write something like "match(switch=1) & fwd(1)" or "~flood()".  Negation is defined above.  Conjunction (&) and disjunction (|) evaluate in exactly the same way as the sequential (>>) and parallel (+) composition operators, respectively.  The only difference between
 ```
 condition1 = match(dstmac=MAC(00:00:00:00:00:01)) & match(srcmac=MAC(00:00:00:00:00:02))
 ```
@@ -27,4 +35,3 @@ will result in a type error, while writing
 ~condition1
 ```
 will work out just fine.
-* Note: unlike other basic policy types, drop and identity don't require a constructor call "()".  This is because they are singletons - there is only one drop policy and only one identity policy - unlike say the fwd policy type which can have many different policy instantiations [e.g., fwd(1), fwd(2), …].
