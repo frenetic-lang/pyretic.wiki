@@ -1,4 +1,4 @@
-Every Pyretic program must have a main method and import at minimum the Pyretic core library.  The main method must return an instance of Pyretic's Policy class (or any decendant class).  See [here](https://github.com/frenetic-lang/pyretic/wiki/Language-Basics) for some basic Pyretic policies and combinators.  
+Every Pyretic program must have a main method and import at minimum the Pyretic core library.  The main method must return an instance of Pyretic's Policy class (or any descendant class).  See [here](https://github.com/frenetic-lang/pyretic/wiki/Language-Basics) for some basic Pyretic policies and combinators.  
 
 For example, one of the simplest Pyretic programs you can write is
 ```
@@ -26,4 +26,4 @@ def main(clients, servers):
     ...
 ```
 
-
+Next: [Language Basics](https://github.com/frenetic-lang/pyretic/wiki/Language-Basics)
