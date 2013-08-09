@@ -36,3 +36,16 @@ will result in a type error, while writing
 ~condition1
 ```
 will work out just fine.
+
+### Conditional Execution
+Filter policies are exactly what you want to conditionally execute code.
+For example, if you want to write a new policy 'split' that forwards traffic to destination IP 10.0.0.1 out port 1 and traffic to any other destination out port 2, then you can write this using the basic combinators discussed above as:
+```
+split = (match(dstip=IP('10.0.0.1')) >> fwd(1)) + (~match(dstip=IP('10.0.0.2')) >> fwd(2))
+```
+alternately, you can use the convenience 'if_' policy to write this more concisely as
+```
+split = if_(match(dstip=IP('10.0.0.1')),fwd(1),fwd(2)
+```
+Both of these encodings are semantically identical (they mean the exact same thing and produce the exact same behavior.  And in both cases 'split' is just a subclass of Policy which when eval'd on a packet will produce a set of packets.
+
