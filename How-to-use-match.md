@@ -1,5 +1,4 @@
 ### match(f=v): match packets whose field f has value v
-
 Built-in fields are:
 <table>
 <tr><td>FIELD</td>                  <td>TYPE</td>            <td>EXAMPLE</td></tr>
@@ -18,7 +17,18 @@ Built-in fields are:
 <tr><td>vlan_id     </td><td>           int      </td><td>       0   </td></tr>
 <tr><td>vlan_pcp      </td><td>         int     </td><td>        0   </td></tr>
 </table>   
-Examples:   
+Examples:
+```   
 match(srcip=IP("1.1.1.2"))   
 match(srcmac=MAC("00:00:00:00:00:01"))   
 match(switch=4)   
+```
+
+match also supports multiple field value pairs seperated by a comma - e.g.,
+```
+match(switch=4,srcmac=MAC("00:00:00:00:00:01"))
+```
+which means exactly the same thing as
+```
+match(switch=4) & match(srcmac=MAC("00:00:00:00:00:01"))
+```
