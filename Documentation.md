@@ -1,7 +1,7 @@
 Pyretic documentation is very much a work-in-progress.   
 If you don't see the information you need below, please email jreich@cs.princeton.edu w/ a request explaining what you are looking for.  Thanks!
 
-* [The Main Method](https://github.com/frenetic-lang/pyretic/wiki/Main-method)
+* [The Main Method](https://github.com/frenetic-lang/pyretic/wiki/Main-method) <-- start here
 * [Language Basics](https://github.com/frenetic-lang/pyretic/wiki/Language-basics)
 * [More About Match](https://github.com/frenetic-lang/pyretic/wiki/How-to-use-match)
 * [Query Policies](https://github.com/frenetic-lang/pyretic/wiki/Query-Policies)
