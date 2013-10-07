@@ -5,7 +5,7 @@ Instructions for creating a Pyretic VM from the Mininet VM using VirualBox
 2. Install Python dependencies  
     
          $ sudo apt-get install python-dev python-pip screen
-         $ sudo pip install bitarray ipdb ipaddr pytest
+         $ sudo pip install networkx bitarray ipaddr pytest ipdb
 
 3. Clone the pyretic repository to your home directory   
          
