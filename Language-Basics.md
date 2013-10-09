@@ -45,7 +45,7 @@ split = (match(dstip=IP('10.0.0.1')) >> fwd(1)) + (~match(dstip=IP('10.0.0.1')) 
 ```
 alternately, you can use the convenience 'if_' policy to write this more concisely as
 ```
-split = if_(match(dstip=IP('10.0.0.1')),fwd(1),fwd(2)
+split = if_(match(dstip=IP('10.0.0.1')),fwd(1),fwd(2))
 ```
 Both of these encodings are semantically identical (they mean the exact same thing and produce the exact same behavior.  And in both cases 'split' is just a subclass of Policy which when eval'd on a packet will produce a set of packets.
 
