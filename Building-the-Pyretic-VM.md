@@ -2,10 +2,16 @@ Instructions for creating a Pyretic VM from the Mininet VM using VirualBox
 
 0. Download the [official Mininet VM](https://github.com/mininet/mininet/downloads) (or use your own Mininet VM)
 1. Import into Virtual Box, in "Settings->Basic" set "Name" appropriately
-2. Install Python dependencies  
+2a. Install Python dependencies  
     
          $ sudo apt-get install python-dev python-pip screen
          $ sudo pip install networkx bitarray ipaddr pytest ipdb
+
+2b. Patch asynchat Python dependency (addresses some, but not all, of the bugs in this library)
+
+         $ wget http://frenetic-lang.org/pyretic/useful/asynchat.py
+         $ sudo mv asynchat.py /usr/lib/python2.7/
+         $ sudo chown root:root /usr/lib/python2.7/asynchat.py 
 
 3. Clone the pyretic repository to your home directory   
          
