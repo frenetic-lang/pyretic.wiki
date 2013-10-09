@@ -13,12 +13,21 @@ Instructions for creating a Pyretic VM from the Mininet VM using VirualBox
          $ sudo mv asynchat.py /usr/lib/python2.7/
          $ sudo chown root:root /usr/lib/python2.7/asynchat.py 
 
-4. Clone the pyretic repository to your home directory   
+4. Install git subtree
+
+         $ git clone https://github.com/git/git.git
+         $ pushd git/contrib/subtree/
+         $ make
+         $ sudo install -m 755 git-subtree /usr/lib/git-core
+         $ popd
+         $ rm -rf git
+
+5. Clone the pyretic repository to your home directory   
          
          $ cd ~   
          $ git clone git://github.com/frenetic-lang/pyretic.git
 
-5. Setup your environment variables
+6. Setup your environment variables
 EITHER by adding the following lines to end of .profile:
 
          export PATH=$PATH:$HOME/pyretic:$HOME/pox   
@@ -28,12 +37,12 @@ OR by replacing your .profile
          $ rm .profile
          $ wget http://frenetic-lang.org/pyretic/useful/.profile         
 
-6. add my helpful .screenrc   
+7. add my helpful .screenrc   
 
          $ wget http://frenetic-lang.org/pyretic/useful/.screenrc
 
-7. Prepare VM for export 
+8. Prepare VM for export 
      
          $ sudo cat /dev/zero > zero.fill; sudo sync; sleep 1; sudo sync; sudo rm -f zero.fill; sudo shutdown -h now
 
-8. Export as an ovf
+9. Export as an ovf
