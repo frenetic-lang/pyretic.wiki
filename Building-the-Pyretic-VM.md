@@ -36,6 +36,7 @@ OR by replacing your .profile
 
          $ rm .profile
          $ wget http://frenetic-lang.org/pyretic/useful/.profile         
+         $ chmod g-w .profile         
 
 7. add my helpful .screenrc   
 
