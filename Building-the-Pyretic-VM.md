@@ -4,7 +4,7 @@ Instructions for creating a Pyretic VM from the Mininet VM using VirualBox
 1. Import into Virtual Box, in "Settings->Basic" set "Name" appropriately
 2. Install Python dependencies  
     
-         $ sudo apt-get install python-dev python-pip screen
+         $ sudo apt-get install python-dev python-pip screen hping3
          $ sudo pip install networkx bitarray ipaddr pytest ipdb
 
 3. Patch asynchat Python dependency (addresses some, but not all, of the bugs in this library)
