@@ -26,4 +26,4 @@ def main(clients, servers):
     ...
 ```
 
-Next: [Language Basics](https://github.com/frenetic-lang/pyretic/wiki/Language-Basics)
+### Next: [Language Basics](https://github.com/frenetic-lang/pyretic/wiki/Language-Basics)
