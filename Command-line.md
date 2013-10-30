@@ -2,7 +2,7 @@ Run Pyretic from the command line using `pyretic.py`, e.g.,
 
     $ pyretic.py pyretic.modules.mac_learner
 
-Our typical mininet workflow on the Pyretic VM uses `screen`
+Our typical mininet workflow on the Pyretic VM uses [`screen`](http://www.gnu.org/software/screen/)
    
     $ screen -S test 
 
