@@ -1,6 +1,12 @@
 Run Pyretic from the command line using `pyretic.py`, e.g., 
 
-    $ pyretic.py pyretic.modules.mac_learner
+    $ pyretic.py -m p0 pyretic.modules.mac_learner
+
+The `-m` flag indicates the Pyretic runtime's mode of operation.
+
+* `interpreted` (`i`) - every packet is processed in the controller runtime.  Unsurpsingly slow, but useful for debugging.
+* `reactive` (`r0`) - rules are reactively pushed to switches based on the Pyretic policy and the packets seen.
+* `proactive` (`p0`) - rules are proactively pushed to switches based on the Pyretic policy.  Generally the highest performant mode currently available.
 
 Our typical mininet workflow on the Pyretic VM uses [`screen`](http://www.gnu.org/software/screen/)
    
