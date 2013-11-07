@@ -27,7 +27,7 @@ and
 ```
 condition2 = match(dstmac=EthAddr(00:00:00:00:00:01)) >> match(srcmac=EthAddr(00:00:00:00:00:02))
 ```
-is that the outport of the former (condition1) is a FilterPolicy and the output of the later (condition2) is just a Policy.  condition1 and condition2 will produce identical output, but since condition2 isn't a subclass of FilterPolicy writing 
+is that the output of the former (condition1) is a FilterPolicy and the output of the latter (condition2) is just a Policy.  condition1 and condition2 will produce identical output, but since condition2 isn't a subclass of FilterPolicy writing 
 ```
 ~condition2
 ```
@@ -47,6 +47,6 @@ alternately, you can use the convenience 'if_' policy to write this more concise
 ```
 split = if_(match(dstip=IPAddr('10.0.0.1')),fwd(1),fwd(2))
 ```
-Both of these encodings are semantically identical (they mean the exact same thing and produce the exact same behavior.  And in both cases 'split' is just a subclass of Policy which when eval'd on a packet will produce a set of packets.
+Both of these encodings are semantically identical - they mean the exact same thing and produce the exact same behavior.  And in both cases 'split' is just a subclass of Policy which when eval'd on a packet will produce a set of packets.
 
 ### Next: [Query Policies](https://github.com/frenetic-lang/pyretic/wiki/Query-Policies)
