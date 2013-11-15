@@ -5,10 +5,10 @@ Built-in fields are:
 <tr><td>switch</td>                 <td>int</td>            <td>4</td>   </tr>
 <tr><td>inport</td>                 <td>int</td>             <td>3</td>   </tr>
 <tr><td>outport</td>                <td>int</td>             <td>2</td>   </tr>
-<tr><td>srcmac    </td><td>             MAC       </td><td>      MAC('00:00:00:00:00:01') </td></tr>  
-<tr><td>dstmac    </td><td>             MAC       </td><td>      MAC('00:00:00:00:00:03') </td></tr>  
-<tr><td>srcip     </td><td>             IP,string   </td><td>    IP('10.0.1.1'), '10.0.0/24'   </td></tr>
-<tr><td>dstip      </td><td>            IP,string     </td><td>  IP('10.0.1.2'), '10.0.1/24'</td></tr>   
+<tr><td>srcmac    </td><td>             EthAddr       </td><td>      MAC('00:00:00:00:00:01') </td></tr>  
+<tr><td>dstmac    </td><td>             EthAddr       </td><td>      MAC('00:00:00:00:00:03') </td></tr>  
+<tr><td>srcip     </td><td>             IPAddr,string   </td><td>    IPAddr('10.0.1.1'), '10.0.0/24'   </td></tr>
+<tr><td>dstip      </td><td>            IPAddr,string     </td><td>  IPAddr('10.0.1.2'), '10.0.1/24'</td></tr>   
 <tr><td>tos          </td><td>          int    </td><td>         0   </td></tr>
 <tr><td>srcport      </td><td>          int     </td><td>        80   </td></tr>
 <tr><td>dstport      </td><td>          int    </td><td>         8080  </td></tr> 
@@ -19,8 +19,8 @@ Built-in fields are:
 </table>   
 Examples:
 ```   
-match(srcip=IP("1.1.1.2"))   
-match(srcmac=MAC("00:00:00:00:00:01"))   
+match(srcip=IPAddr("1.1.1.2"))   
+match(srcmac=EthAddr("00:00:00:00:00:01"))   
 match(switch=4)   
 ```
 
