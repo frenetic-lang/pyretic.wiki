@@ -9,8 +9,8 @@
         def set_network(self, network):
             self.network = network
 
-        def read_network(self):
-            return self.network
+        def read_topology(self):
+            return self.network.topology
 
         def __repr__(self):
             return "topo_reader"
