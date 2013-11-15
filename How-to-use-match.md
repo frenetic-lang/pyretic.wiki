@@ -5,8 +5,8 @@ Built-in fields are:
 <tr><td>switch</td>                 <td>int</td>            <td>4</td>   </tr>
 <tr><td>inport</td>                 <td>int</td>             <td>3</td>   </tr>
 <tr><td>outport</td>                <td>int</td>             <td>2</td>   </tr>
-<tr><td>srcmac    </td><td>             EthAddr       </td><td>      MAC('00:00:00:00:00:01') </td></tr>  
-<tr><td>dstmac    </td><td>             EthAddr       </td><td>      MAC('00:00:00:00:00:03') </td></tr>  
+<tr><td>srcmac    </td><td>             EthAddr       </td><td>      EthAddr('00:00:00:00:00:01') </td></tr>  
+<tr><td>dstmac    </td><td>             EthAddr       </td><td>      EthAddr('00:00:00:00:00:03') </td></tr>  
 <tr><td>srcip     </td><td>             IPAddr,string   </td><td>    IPAddr('10.0.1.1'), '10.0.0/24'   </td></tr>
 <tr><td>dstip      </td><td>            IPAddr,string     </td><td>  IPAddr('10.0.1.2'), '10.0.1/24'</td></tr>   
 <tr><td>tos          </td><td>          int    </td><td>         0   </td></tr>
