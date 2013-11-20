@@ -5,7 +5,7 @@ Instructions for creating a Pyretic VM from the Mininet VM using VirualBox
 2. Install Python dependencies  
     
          $ sudo apt-get install python-dev python-pip screen hping3
-         $ sudo pip install networkx bitarray ipaddr pytest ipdb netaddr
+         $ sudo pip install networkx bitarray netaddr ipaddr pytest ipdb 
 
 3. Patch asynchat Python dependency (addresses some, but not all, of the bugs in this library)
 
