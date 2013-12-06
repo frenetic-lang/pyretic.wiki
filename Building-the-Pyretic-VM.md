@@ -1,6 +1,6 @@
 Instructions for creating a Pyretic VM from the Mininet VM using VirualBox
 
-0. Download the [official Mininet VM](https://bitbucket.org/mininet/mininet-vm-images/downloads)
+0. Download the [official Mininet VM](https://bitbucket.org/mininet/mininet-vm-images/downloads) (instructions tested using mininet-2.1.0-130919-ubuntu-13.04-server amd64 and i386 images)
 1. Import into Virtual Box, in "Settings->Basic" set "Name" appropriately
 2. Install Python dependencies  
     
