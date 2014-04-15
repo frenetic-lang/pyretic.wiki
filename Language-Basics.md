@@ -13,7 +13,7 @@ As Pyretic is embedded in Python, we've chosen to implement these conceptual pol
 <tr><td>forward</td><td>fwd(a)</td><td>returns set containing copy of packet where outport field is set to a</td><td>fwd(1)</td></tr>
 <tr><td>flood</td><td>flood()</td><td>returns set containing one copy of packet for each port on the spanning tree</td><td>flood()</td></tr>
 <tr><td>parallel composition</td><td>A + B</td><td>returns the union of A's output and B's output</td><td>fwd(1) + fwd(2)</td></tr>
-<tr><td>sequential composition</td><td>A >> B</td><td>returns B's output where A's output is B's input</td><td>modify(dstip=IPAddr(10.0.0.2)) >> fwd(2)  match(switch=1) >> flood()</td></tr>
+<tr><td>sequential composition</td><td>A >> B</td><td>returns B's output where A's output is B's input</td><td>modify(dstip=IPAddr('10.0.0.2')) >> fwd(2)  match(switch=1) >> flood()</td></tr>
 <tr><td>negation</td><td> ~A </td><td>returns logical negation of filter* policies </td><td> ~match(switch=1) </td></tr>
 </table>
 * Note: unlike other basic policy types, drop and identity don't require a constructor call "()".  This is because they are singletons - there is only one drop policy and only one identity policy - unlike say the fwd policy type which can have many different policy instantiations [e.g., fwd(1), fwd(2), …].
