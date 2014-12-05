@@ -1,5 +1,5 @@
 The Pyretic tutorial is very much a work-in-progress.   
-If you don't see the information you need below, please email jreich@cs.princeton.edu w/ a request explaining what you are looking for.  Thanks!
+If you don't see the information you need below, please email jreich@research.att.com w/ a request explaining what you are looking for.  And if there's information you see missing, go ahead and add it.  Thanks!
 
 * [Running Pyretic](https://github.com/frenetic-lang/pyretic/wiki/running-pyretic) <-- start here
 * [The Main Method](https://github.com/frenetic-lang/pyretic/wiki/Main-method) 
