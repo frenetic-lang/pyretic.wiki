@@ -1,5 +1,4 @@
-The Pyretic tutorial is very much a work-in-progress.   
-If you don't see the information you need below, please email jreich@research.att.com w/ a request explaining what you are looking for.  And if there's information you see missing, go ahead and add it.  Thanks!
+This tutorial is an evolving document.  If you don't see the information you need below, please email jreich@research.att.com w/ a request explaining what you are looking for.  And if there's information you see missing, go ahead and add it.  Thanks!
 
 * [Running Pyretic](https://github.com/frenetic-lang/pyretic/wiki/running-pyretic) <-- start here
 * [The Main Method](https://github.com/frenetic-lang/pyretic/wiki/Main-method) 
@@ -7,3 +6,4 @@ If you don't see the information you need below, please email jreich@research.at
 * [More About Match](https://github.com/frenetic-lang/pyretic/wiki/How-to-use-match)
 * [Query Policies](https://github.com/frenetic-lang/pyretic/wiki/Query-Policies)
 * [Dynamic Policies](https://github.com/frenetic-lang/pyretic/wiki/Dynamic-Policies) 
+* [Accessing Topology](https://github.com/frenetic-lang/pyretic/wiki/Accessing-Topology) 
