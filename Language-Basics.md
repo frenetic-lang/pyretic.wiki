@@ -49,4 +49,4 @@ split = if_(match(dstip=IPAddr('10.0.0.1')),fwd(1),fwd(2))
 ```
 Both of these encodings are semantically identical - they mean the exact same thing and produce the exact same behavior.  And in both cases 'split' is just a subclass of Policy which when eval'd on a packet will produce a set of packets.
 
-### Next: [Query Policies](https://github.com/frenetic-lang/pyretic/wiki/Query-Policies)
+### Back: [Main Method](https://github.com/frenetic-lang/pyretic/wiki/main-method) / Next: [Query Policies](https://github.com/frenetic-lang/pyretic/wiki/Query-Policies)
