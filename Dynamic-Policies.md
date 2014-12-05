@@ -29,3 +29,5 @@ Note that here the query Q is defined as in the previous subsection; the only di
 ```
 producing a policy that can be used in exactly the same ways as any other. For example, to compose server load balancing with routing, we might write the following.
  rrlb_on_switch3 >> route
+
+### Back: [Query Policies](https://github.com/frenetic-lang/pyretic/wiki/Query-Policies)
