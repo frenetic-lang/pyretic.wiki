@@ -45,4 +45,7 @@ To print each packet that arrives at Q, the programmer registers a callback rout
 ```
 The runtime system handles all of the low-level details of supporting queries-installing rules, polling the counters, receiving the responses, combining the results as needed, and composing query implementation with the implementation of other policies. For example, suppose the programmer composes the example monitoring query with a routing policy that forwards packets based on the destination IP address. The runtime system ensures that the first TCP port 80 packet from each source IP address reaches the application's printer routine, while guaranteeing that this packet (and all subsequent packets from this source) are forwarded to the output port indicated by the routing policy.
 
+### Note
+When using proactively compiled counting queries in mininet with OpenVSwitch, it is possible that counts are under-reported when the network policy changes too fast. This is because [counters may not be updated frequently enough](http://comments.gmane.org/gmane.linux.network.openvswitch.general/5446) for switch rules that change too fast, resulting in the polled flow counters not accounting for all traffic processed by those rules.
+
 ### Next: [Dynamic Policies](https://github.com/frenetic-lang/pyretic/wiki/Dynamic-Policies)
