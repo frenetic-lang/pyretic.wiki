@@ -48,4 +48,4 @@ The runtime system handles all of the low-level details of supporting queries-in
 #### Note
 When using proactively compiled counting queries in mininet with OpenVSwitch, it is possible that counts are under-reported when the network policy changes too fast. This is because [counters may not be updated frequently enough](http://comments.gmane.org/gmane.linux.network.openvswitch.general/5446) for switch rules that change too fast, resulting in the polled flow counters not accounting for all traffic processed by those rules.
 
-### Next: [Dynamic Policies](https://github.com/frenetic-lang/pyretic/wiki/Dynamic-Policies)
+### Back: [Language Basics](https://github.com/frenetic-lang/pyretic/wiki/Language-Basics) / Next: [Dynamic Policies](https://github.com/frenetic-lang/pyretic/wiki/Dynamic-Policies)
