@@ -1,3 +1,5 @@
+## Tutorial
+
 This tutorial is an evolving document.  If you don't see the information you need below, please email jreich@research.att.com w/ a request explaining what you are looking for.  And if there's information you see missing, go ahead and add it.  Thanks!
 
 * [Running Pyretic](https://github.com/frenetic-lang/pyretic/wiki/running-pyretic) <-- start here
@@ -7,3 +9,8 @@ This tutorial is an evolving document.  If you don't see the information you nee
 * [Query Policies](https://github.com/frenetic-lang/pyretic/wiki/Query-Policies)
 * [Dynamic Policies](https://github.com/frenetic-lang/pyretic/wiki/Dynamic-Policies) 
 * [Accessing Topology](https://github.com/frenetic-lang/pyretic/wiki/Accessing-Topology) 
+
+## Documentation / Instructions
+* [Sphinx Docs](http://frenetic-lang.org/pyretic/doc/)
+* [Instructions to generate Sphinx Docs](https://github.com/frenetic-lang/pyretic/wiki/Generating-documentation)
+* [Instructions to build Pyretic VM](https://github.com/frenetic-lang/pyretic/wiki/Building-the-Pyretic-VM)
