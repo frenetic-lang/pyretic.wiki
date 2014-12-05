@@ -10,7 +10,6 @@ This tutorial is an evolving document.  If you don't see the information you nee
 * [Dynamic Policies](https://github.com/frenetic-lang/pyretic/wiki/Dynamic-Policies) 
 * [Accessing Topology](https://github.com/frenetic-lang/pyretic/wiki/Accessing-Topology) 
 
-## Documentation / Instructions
-* [Sphinx Docs](http://frenetic-lang.org/pyretic/doc/)
-* [Instructions to generate Sphinx Docs](https://github.com/frenetic-lang/pyretic/wiki/Generating-documentation)
+## Additional Documentation
+* [Sphinx Docs](http://frenetic-lang.org/pyretic/doc/) ([to generate from scratch](https://github.com/frenetic-lang/pyretic/wiki/Generating-documentation))
 * [Instructions to build Pyretic VM](https://github.com/frenetic-lang/pyretic/wiki/Building-the-Pyretic-VM)
