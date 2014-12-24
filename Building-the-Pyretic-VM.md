@@ -50,7 +50,7 @@ OR by replacing your .profile
 
 9. Export as an ovf
 
-## SSH Interface Setup if Using VirtualBox
+#### SSHInterface Setup (for VirtualBox)
 
 0. Import OVF
 1. Boot
@@ -66,4 +66,4 @@ OR by replacing your .profile
 
         $ sudo shutdown -h now
 
-4. Add network adapter as per the Mininet Setup instructions (go to Virtual Box Preferences -> Network and add a new Virtualbox-wide host-only adapter, then add that host-only adapter to your VM)
+4. Continue with http://mininet.org/vm-setup-notes/ "SSH into VM"
