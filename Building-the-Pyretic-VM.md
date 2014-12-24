@@ -1,7 +1,7 @@
 Instructions for creating a Pyretic VM from the Mininet VM using VirualBox
 
 0. Download the [official Mininet VM](https://github.com/mininet/mininet/wiki/Mininet-VM-Images) (instructions tested using mininet-2.1.0p2-140718-ubuntu-14.04-server amd64 and i386 images)
-1. Import into Virtual Box, in "Settings->Basic" set "Name" appropriately
+1. Follow instructions at http://mininet.org/vm-setup-notes/ through "Log in into VM" 
 2. Install Python dependencies  
     
          $ sudo apt-get install python-dev python-pip python-netaddr screen hping3 ml-lpt graphviz ruby1.9.1-dev libboost-dev libboost-test-dev libboost-program-options-dev libevent-dev automake libtool flex bison pkg-config g++ libssl-dev python-all python-all-dev python-all-dbg
@@ -49,3 +49,21 @@ OR by replacing your .profile
          $ sudo cat /dev/zero > zero.fill; sudo sync; sleep 1; sudo sync; sudo rm -f zero.fill; sudo shutdown -h now
 
 9. Export as an ovf
+
+## SSH Interface Setup if Using VirtualBox
+
+0. Import OVF
+1. Boot
+2. If you are using VirtualBox append to `/etc/network/interfaces`
+
+        # The host-only network interface
+        auto eth1
+        iface eth1 inet dhcp
+
+  In some instances, VirtualBox might not name the interfaces starting from eth0, eth1, ... (instead, it appends a higher number after `eth` for the first interface). You can check this through `ifconfig -a`, and add the corresponding interface entry above.
+
+3. shutdown
+
+        $ sudo shutdown -h now
+
+4. Add network adapter as per the Mininet Setup instructions (go to Virtual Box Preferences -> Network and add a new Virtualbox-wide host-only adapter, then add that host-only adapter to your VM)
