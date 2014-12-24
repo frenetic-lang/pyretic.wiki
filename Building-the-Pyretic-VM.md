@@ -54,7 +54,7 @@ OR by replacing your .profile
 ***
 
 
-#### SSHInterface Setup (for VirtualBox)
+#### SSH Interface Setup (for VirtualBox)
 
 0. Import OVF
 1. Boot
