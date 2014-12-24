@@ -50,16 +50,21 @@ OR by replacing your .profile
 
 9. Export as an ovf
 
+
+***
+
+
 #### SSHInterface Setup (for VirtualBox)
 
 0. Import OVF
 1. Boot
-2. If you are using VirtualBox append to `/etc/network/interfaces`
+2. Append 
 
         # The host-only network interface
         auto eth1
         iface eth1 inet dhcp
 
+  to `/etc/network/interfaces`
   In some instances, VirtualBox might not name the interfaces starting from eth0, eth1, ... (instead, it appends a higher number after `eth` for the first interface). You can check this through `ifconfig -a`, and add the corresponding interface entry above.
 
 3. Reboot
