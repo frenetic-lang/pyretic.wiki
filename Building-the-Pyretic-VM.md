@@ -62,8 +62,8 @@ OR by replacing your .profile
 
   In some instances, VirtualBox might not name the interfaces starting from eth0, eth1, ... (instead, it appends a higher number after `eth` for the first interface). You can check this through `ifconfig -a`, and add the corresponding interface entry above.
 
-3. shutdown
+3. Reboot
 
-        $ sudo shutdown -h now
+        $ sudo reboot
 
 4. Continue with http://mininet.org/vm-setup-notes/ "SSH into VM"
