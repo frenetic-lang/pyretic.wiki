@@ -5,7 +5,7 @@ Instructions for creating a Pyretic VM from the Mininet VM using VirualBox
 2. Install Python dependencies  
     
          $ sudo apt-get install python-dev python-pip python-netaddr screen hping3 ml-lpt graphviz ruby1.9.1-dev libboost-dev libboost-test-dev libboost-program-options-dev libevent-dev automake libtool flex bison pkg-config g++ libssl-dev python-all python-all-dev python-all-dbg
-         $ sudo pip install networkx bitarray netaddr ipaddr pytest ipdb sphinx pyparsing==1.5.7 
+         $ sudo pip install networkx bitarray netaddr ipaddr pytest ipdb sphinx pyparsing==1.5.7 yappi
          $ sudo gem install jekyll
 
 3. Patch asynchat Python dependency (addresses some, but not all, of the bugs in this library)
