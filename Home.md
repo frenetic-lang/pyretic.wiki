@@ -17,9 +17,9 @@ This tutorial is an evolving document.  If you don't see the information you nee
 
 ***
 
-## Platform Development
-* [Wishlist](https://github.com/frenetic-lang/pyretic/wiki/Wishlist)
-
 ## Additional Documentation
 * [Sphinx Docs](http://frenetic-lang.org/pyretic/doc/) ([to generate from scratch](https://github.com/frenetic-lang/pyretic/wiki/Generating-documentation))
 * [Instructions to build Pyretic VM](https://github.com/frenetic-lang/pyretic/wiki/Building-the-Pyretic-VM)
+
+## Platform Development
+* [Wishlist](https://github.com/frenetic-lang/pyretic/wiki/Wishlist)
