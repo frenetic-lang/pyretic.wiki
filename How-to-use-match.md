@@ -7,8 +7,8 @@ Built-in fields are:
 <tr><td>outport</td>                <td>int</td>             <td>2</td>   </tr>
 <tr><td>srcmac    </td><td>             EthAddr       </td><td>      EthAddr('00:00:00:00:00:01') </td></tr>  
 <tr><td>dstmac    </td><td>             EthAddr       </td><td>      EthAddr('00:00:00:00:00:03') </td></tr>  
-<tr><td>srcip     </td><td>             IPAddr,string   </td><td>    IPAddr('10.0.1.1'), '10.0.0/24'   </td></tr>
-<tr><td>dstip      </td><td>            IPAddr,string     </td><td>  IPAddr('10.0.1.2'), '10.0.1/24'</td></tr>   
+<tr><td>srcip     </td><td>             IPAddr or string   </td><td>    IPAddr('10.0.1.1'), '10.0.0.0/24'   </td></tr>
+<tr><td>dstip      </td><td>            IPAddr or string     </td><td>  IPAddr('10.0.1.2'), '10.0.0.1/24'</td></tr>   
 <tr><td>tos          </td><td>          int    </td><td>         0   </td></tr>
 <tr><td>srcport      </td><td>          int     </td><td>        80   </td></tr>
 <tr><td>dstport      </td><td>          int    </td><td>         8080  </td></tr> 
@@ -19,7 +19,8 @@ Built-in fields are:
 </table>   
 Examples:
 ```   
-match(srcip=IPAddr("1.1.1.2"))   
+match(srcip=IPAddr("1.1.1.2"))
+match(srcip="1.1.1.0/24"))
 match(srcmac=EthAddr("00:00:00:00:00:01"))   
 match(switch=4)   
 ```
