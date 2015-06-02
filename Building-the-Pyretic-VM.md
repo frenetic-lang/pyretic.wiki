@@ -27,7 +27,7 @@ Instructions for creating a Pyretic VM from the Mininet VM using VirualBox
 5. Clone the pyretic repository to your home directory   
          
          $ cd ~   
-         $ git clone git://github.com/frenetic-lang/pyretic.git
+         $ git clone http://github.com/frenetic-lang/pyretic.git
 
 6. Setup your environment variables
 EITHER by adding the following lines to end of .profile:
