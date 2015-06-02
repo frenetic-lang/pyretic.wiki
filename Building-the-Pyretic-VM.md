@@ -48,7 +48,7 @@ OR by replacing your .profile
      
          $ sudo cat /dev/zero > zero.fill; sudo sync; sleep 1; sudo sync; sudo rm -f zero.fill; sudo shutdown -h now
 
-NOTE: The above command will be interrupted when disk is full, the following output will be displayed: cat: write error: No space left on the device. 
+         NOTE: The above command will be interrupted when disk is full, the following output will be displayed: cat: write error: No space left on the device. 
 
 9. Export as an ovf
 
