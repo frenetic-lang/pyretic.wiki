@@ -1,22 +1,23 @@
 ### match(f=v): match packets whose field f has value v
 Built-in fields are:
 <table>
-<tr><td>FIELD</td>                  <td>TYPE</td>            <td>EXAMPLE</td></tr>
-<tr><td>switch</td>                 <td>int</td>            <td>4</td>   </tr>
-<tr><td>inport</td>                 <td>int</td>             <td>3</td>   </tr>
-<tr><td>outport</td>                <td>int</td>             <td>2</td>   </tr>
-<tr><td>srcmac    </td><td>             EthAddr       </td><td>      EthAddr('00:00:00:00:00:01') </td></tr>  
-<tr><td>dstmac    </td><td>             EthAddr       </td><td>      EthAddr('00:00:00:00:00:03') </td></tr>  
-<tr><td>srcip     </td><td>             IPAddr or string   </td><td>    IPAddr('10.0.1.1'), '10.0.0.0/24'   </td></tr>
-<tr><td>dstip      </td><td>            IPAddr or string     </td><td>  IPAddr('10.0.1.2'), '10.0.0.1/24'</td></tr>   
-<tr><td>tos          </td><td>          int    </td><td>         0   </td></tr>
-<tr><td>srcport      </td><td>          int     </td><td>        80   </td></tr>
+<tr><td>FIELD</td>                  <td>TYPE</td>            <td>EXAMPLE</td><td>NOTES</td></tr>
+<tr><td>switch</td>                 <td>int</td>            <td>4</td>   <td></td></tr>
+<tr><td>inport</td>                 <td>int</td>             <td>3</td>   <td></td></tr>
+<tr><td>outport</td>                <td>int</td>             <td>2</td>   <td></td></tr>
+<tr><td>srcmac    </td><td>             EthAddr       </td><td>      EthAddr('00:00:00:00:00:01') </td><td></td></tr>  
+<tr><td>dstmac    </td><td>             EthAddr       </td><td>      EthAddr('00:00:00:00:00:03') </td><td></td></tr>  
+<tr><td>srcip     </td><td>             IPAddr or string   </td><td>    IPAddr('10.0.1.1'), '10.0.0.0/24'   </td><td></td></tr>
+<tr><td>dstip      </td><td>            IPAddr or string     </td><td>  IPAddr('10.0.1.2'), '10.0.0.1/24'</td><td></td></tr>   
+<tr><td>tos          </td><td>          int    </td><td>         0   </td><td></td></tr>
+<tr><td>srcport      </td><td>          int     </td><td>        80   </td><td rowspan=1></td>Requires the ethtype and protocol to be set</tr>
 <tr><td>dstport      </td><td>          int    </td><td>         8080  </td></tr> 
-<tr><td>ethtype       </td><td>         int    </td><td>         1   </td></tr>
-<tr><td>protocol    </td><td>           int     </td><td>        7   </td></tr>
-<tr><td>vlan_id     </td><td>           int      </td><td>       0   </td></tr>
-<tr><td>vlan_pcp      </td><td>         int     </td><td>        0   </td></tr>
+<tr><td>ethtype       </td><td>         int    </td><td>         1   </td><td></td></tr>
+<tr><td>protocol    </td><td>           int     </td><td>        7   </td><td></td></tr>
+<tr><td>vlan_id     </td><td>           int      </td><td>       0   </td><td></td></tr>
+<tr><td>vlan_pcp      </td><td>         int     </td><td>        0   </td><td></td></tr>
 </table>   
+
 Examples:
 ```
 from pyretic.core import packet
