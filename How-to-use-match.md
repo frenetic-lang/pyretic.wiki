@@ -36,3 +36,14 @@ which means exactly the same thing as
 ```
 match(switch=4) & match(srcmac=MAC("00:00:00:00:00:01"))
 ```
+Standard boolean logic applies here:
+```
+# Anything not in the 10.0.0.0-10.255.255.255 subnet
+~match(srcip='10.0.0.0/8')
+# Anything in one of these private subnets
+match(srcip='10.0.0.0/8') | match(srcip=192.168.0.0/16)
+# From localhost to localhost
+match(srcip='127.0.0.0/8') & match(dstip='127.0.0.0/8')
+# Or:
+match(srcip='127.0.0.0/8', dstip='127.0.0.0/8')
+```
