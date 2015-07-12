@@ -25,7 +25,7 @@ match(srcip=IPAddr("1.1.1.2"))
 match(srcip="1.1.1.0/24"))
 match(srcmac=EthAddr("00:00:00:00:00:01"))   
 match(switch=4)
-match(dstport=8080, ethtype=packet.IPV4, protocl=packet.TCP_PROTO)
+match(dstport=8080, ethtype=packet.IPV4, protocol=packet.TCP_PROTO)
 ```
 
 match also supports multiple field value pairs seperated by a comma - e.g.,
