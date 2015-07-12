@@ -10,7 +10,7 @@ Built-in fields are:
 <tr><td>srcip     </td><td>             IPAddr or string   </td><td>    IPAddr('10.0.1.1'), '10.0.0.0/24'   </td><td></td></tr>
 <tr><td>dstip      </td><td>            IPAddr or string     </td><td>  IPAddr('10.0.1.2'), '10.0.0.1/24'</td><td></td></tr>   
 <tr><td>tos          </td><td>          int    </td><td>         0   </td><td></td></tr>
-<tr><td>srcport      </td><td>          int     </td><td>        80   </td><td rowspan=1></td>Requires the ethtype and protocol to be set</tr>
+<tr><td>srcport      </td><td>          int     </td><td>        80   </td><td rowspan=1>Requires the ethtype and protocol to be set</td></tr>
 <tr><td>dstport      </td><td>          int    </td><td>         8080  </td></tr> 
 <tr><td>ethtype       </td><td>         int    </td><td>         1   </td><td></td></tr>
 <tr><td>protocol    </td><td>           int     </td><td>        7   </td><td></td></tr>
