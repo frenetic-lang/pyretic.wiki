@@ -18,16 +18,18 @@ Built-in fields are:
 <tr><td>vlan_pcp      </td><td>         int     </td><td>        0   </td></tr>
 </table>   
 Examples:
-```   
+```
+from pyretic.core import packet
 match(srcip=IPAddr("1.1.1.2"))
 match(srcip="1.1.1.0/24"))
 match(srcmac=EthAddr("00:00:00:00:00:01"))   
-match(switch=4)   
+match(switch=4)
+match(dstport=8080, ethtype=packet.IPV4, protocl=packet.TCP_PROTO)
 ```
 
 match also supports multiple field value pairs seperated by a comma - e.g.,
 ```
-match(switch=4,srcmac=MAC("00:00:00:00:00:01"))
+match(switch=4, srcmac=MAC("00:00:00:00:00:01"))
 ```
 which means exactly the same thing as
 ```
