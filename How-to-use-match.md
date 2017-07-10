@@ -13,7 +13,7 @@ Built-in fields are:
 <tr><td>srcport      </td><td>          int     </td><td>        80   </td><td rowspan=2>Requires the ethtype and protocol to be set</td></tr>
 <tr><td>dstport      </td><td>          int    </td><td>         8080  </td></tr> 
 <tr><td>ethtype       </td><td>         int    </td><td>         1   </td><td></td></tr>
-<tr><td>protocol    </td><td>           int     </td><td>        17   </td><td></td rowspan=2>Requires the ethtype to be set</tr>
+<tr><td>protocol    </td><td>           int     </td><td>        17   </td><td>Requires the ethtype to be set</td></tr>
 <tr><td>vlan_id     </td><td>           int      </td><td>       0   </td><td></td></tr>
 <tr><td>vlan_pcp      </td><td>         int     </td><td>        0   </td><td></td></tr>
 </table>   
